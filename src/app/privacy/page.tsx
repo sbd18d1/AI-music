@@ -64,15 +64,33 @@ export default function PrivacyPage() {
               <ul className="list-disc list-inside mt-2 space-y-1">
                 <li>Access the personal data we hold about you</li>
                 <li>Request correction of inaccurate data</li>
-                <li>Request deletion of your data</li>
+                <li><a href="#data-deletion" className="text-primary hover:underline">Request deletion of your data</a></li>
                 <li>Object to or restrict processing of your data</li>
                 <li>Export your data in a portable format</li>
               </ul>
               <p className="mt-2">To exercise these rights, contact us at <a href="mailto:support@smartmusiclab.com" className="text-primary hover:underline">support@smartmusiclab.com</a>.</p>
             </div>
 
+            <div id="data-deletion">
+              <h2 className="text-xl font-semibold text-base-content mb-2">6. Data Deletion Requests</h2>
+              <p>
+                You may request deletion of your personal data at any time. Here is how:
+              </p>
+              <ol className="list-decimal list-inside mt-2 space-y-1">
+                <li>Send an email to <a href="mailto:support@smartmusiclab.com" className="text-primary hover:underline">support@smartmusiclab.com</a> with the subject <strong>&quot;Data Deletion Request&quot;</strong>.</li>
+                <li>Include any of the following that can help us locate your data: your email address used for song delivery, PayPal transaction ID, or a brief description of when you placed an order.</li>
+                <li>We will confirm receipt within 3 business days and complete deletion within 14 days, then notify you by email.</li>
+              </ol>
+              <p className="mt-3">
+                <strong>What will be deleted:</strong> your order records, song descriptions, recipient names, device fingerprints associated with you, and any email addresses used for delivery.
+              </p>
+              <p className="mt-2">
+                <strong>What we may need to retain:</strong> anonymous analytics logs (no longer linked to you), trial-abuse prevention records, and a minimal subset of data required by applicable laws (e.g. tax and accounting obligations).
+              </p>
+            </div>
+
             <div>
-              <h2 className="text-xl font-semibold text-base-content mb-2">6. Cookies & Local Storage</h2>
+              <h2 className="text-xl font-semibold text-base-content mb-2">7. Cookies & Local Storage</h2>
               <p>
                 We use cookies and local storage to:
               </p>
@@ -169,15 +187,31 @@ export default function PrivacyPage() {
               <ul className="list-disc list-inside mt-2 space-y-1">
                 <li>访问我们持有的关于您的个人数据</li>
                 <li>请求更正不准确的数据</li>
-                <li>请求删除您的数据</li>
+                <li><a href="#data-deletion-zh" className="text-primary hover:underline">请求删除您的数据</a></li>
                 <li>反对或限制处理您的数据</li>
                 <li>以可移植格式导出您的数据</li>
               </ul>
               <p className="mt-2">要行使这些权利，请联系 <a href="mailto:support@smartmusiclab.com" className="text-primary hover:underline">support@smartmusiclab.com</a>。</p>
             </div>
 
+            <div id="data-deletion-zh">
+              <h2 className="text-xl font-semibold text-base-content mb-2">六、数据删除请求</h2>
+              <p>您可随时请求删除您的个人数据，操作方式如下：</p>
+              <ol className="list-decimal list-inside mt-2 space-y-1">
+                <li>发送邮件至 <a href="mailto:support@smartmusiclab.com" className="text-primary hover:underline">support@smartmusiclab.com</a>，主题请注明 <strong>&quot;数据删除请求&quot;</strong>。</li>
+                <li>邮件中请附上任一能帮助我们定位您数据的信息：用于接收歌曲的邮箱地址、PayPal 交易单号，或大致的下单时间说明。</li>
+                <li>我们将在 3 个工作日内确认收到请求，并在 14 天内完成删除，随后通过邮件通知您。</li>
+              </ol>
+              <p className="mt-3">
+                <strong>将被删除的内容：</strong>您的订单记录、歌曲描述、收件人姓名、与您关联的设备指纹，以及用于交付的邮箱地址。
+              </p>
+              <p className="mt-2">
+                <strong>依法保留的内容：</strong>已不再与您关联的匿名统计日志、用于防止滥用的试用限制记录，以及适用法律要求保留的最小必要数据（如税务与会计凭证）。
+              </p>
+            </div>
+
             <div>
-              <h2 className="text-xl font-semibold text-base-content mb-2">六、Cookie 与本地存储</h2>
+              <h2 className="text-xl font-semibold text-base-content mb-2">七、Cookie 与本地存储</h2>
               <p>我们使用 Cookie 和本地存储来：</p>
               <ul className="list-disc list-inside mt-2 space-y-1">
                 <li>维持您的会话和试用状态</li>
@@ -189,28 +223,28 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="text-xl font-semibold text-base-content mb-2">七、数据保留</h2>
+              <h2 className="text-xl font-semibold text-base-content mb-2">八、数据保留</h2>
               <p>
                 我们在提供服务和履行法律义务所需的期限内保留订单数据。试用使用记录将无限期保留以防止滥用。统计记录（访问与点击日志，含大致地理位置）最多保留 12 个月。您可随时请求删除数据。
               </p>
             </div>
 
             <div>
-              <h2 className="text-xl font-semibold text-base-content mb-2">八、儿童隐私</h2>
+              <h2 className="text-xl font-semibold text-base-content mb-2">九、儿童隐私</h2>
               <p>
                 本服务不面向 13 岁以下儿童。我们不会故意收集 13 岁以下儿童的个人信息。如您认为我们收集了儿童信息，请立即联系我们。
               </p>
             </div>
 
             <div>
-              <h2 className="text-xl font-semibold text-base-content mb-2">九、政策变更</h2>
+              <h2 className="text-xl font-semibold text-base-content mb-2">十、政策变更</h2>
               <p>
                 我们可能不时更新本隐私政策。变更将在本页面发布并注明修订日期。继续使用服务即表示接受更新后的政策。
               </p>
             </div>
 
             <div>
-              <h2 className="text-xl font-semibold text-base-content mb-2">十、联系我们</h2>
+              <h2 className="text-xl font-semibold text-base-content mb-2">十一、联系我们</h2>
               <p>
                 如您对本隐私政策有任何疑问，请通过 <a href="mailto:support@smartmusiclab.com" className="text-primary hover:underline">support@smartmusiclab.com</a> 联系我们。
               </p>
